@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Anna University Marksheet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Anna University Marksheet</h2>
+
+    <label>DPCO:</label>
+    <input type="number" id="dpco" min="0" max="100">
+    <div class="error" id="dpcoError"></div>
+
+    <label>Foundation of Data Science:</label>
+    <input type="number" id="fds" min="0" max="100">
+    <div class="error" id="fdsError"></div>
+
+    <label>Discrete Mathematics:</label>
+    <input type="number" id="dm" min="0" max="100">
+    <div class="error" id="dmError"></div>
+
+    <label>OOPS:</label>
+    <input type="number" id="oops" min="0" max="100">
+    <div class="error" id="oopsError"></div>
+
+    <label>Data Structure:</label>
+    <input type="number" id="ds" min="0" max="100">
+    <div class="error" id="dsError"></div>
+
+    <button id="submitBtn" onclick="calculate()">Submit</button>
+
+    <div id="result" class="result-area">
+        <div class="row">
+            <div class="box" id="statusBox">Status:</div>
+            <div class="box" id="gradeBox">Grade:</div>
+        </div>
+        <div class="row">
+            <div class="box" id="totalBox">Total:</div>
+            <div class="box" id="avgBox">Average:</div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
